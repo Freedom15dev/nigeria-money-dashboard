@@ -16,5 +16,17 @@
     "note": "models.naira_outlook re-run on data to Sep 2026 (seed 42); reproduces the published ranges and adds every month to Sep 2030",
     "sha256": "82db35d0b07eb2aa3ba86f733f881ad541c3880d5801a01a6723232bdf5e6092",
     "saved_at_utc": "2026-11-13T16:10:38+00:00"
+  },
+  "inflation_2026-10.csv": {
+    "source": "pipeline",
+    "note": "run_all.py",
+    "sha256": "9f23c9298b007f1ca7a04203e3ab4327478bb9a6a530c084a9906f67b4e31e30",
+    "saved_at_utc": "2026-11-30T19:05:46+00:00"
+  },
+  "naira_2026-10.csv": {
+    "source": "pipeline",
+    "note": "run_all.py",
+    "sha256": "6a86dc82e2286a22d4025aa4f23f3e26b5ce704296c2699bd21d99d44aa11230",
+    "saved_at_utc": "2026-11-30T19:05:46+00:00"
   }
 }

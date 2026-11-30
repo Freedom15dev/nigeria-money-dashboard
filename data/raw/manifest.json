@@ -1,37 +1,37 @@
 {
   "inflation": {
     "url": "https://www.cbn.gov.ng/api/GetAllInflationRates",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
     "records": 286,
     "sha256": "48d262d2925dc73472f9c36f787e95734b3f07fbede05b6c8dec855a44a9dd94"
   },
   "money_market": {
     "url": "https://www.cbn.gov.ng/api/GetAllMoneyMarketIndicators",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
-    "records": 249,
-    "sha256": "bdb8412584d6bafba6534bbe556f2ac840029d184910c330ae569df5e9260f35"
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
+    "records": 250,
+    "sha256": "f5809805bd43029d0bd0adab08f08ef9c562272232f27a4b454dee791751e9f8"
   },
   "money_credit": {
     "url": "https://www.cbn.gov.ng/api/GetAllMoneyAndCreditStats",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
-    "records": 437,
-    "sha256": "abf2ed013b22a7a0ce15c4565ee9a29da93157f21ac995c2efed13c124402f72"
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
+    "records": 438,
+    "sha256": "c3e78a378afbada237f42c3543992190c8d98d1317ee210436536f8a2d1983eb"
   },
   "exchange_rates": {
     "url": "https://www.cbn.gov.ng/api/GetAllExchangeRates",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
-    "records": 62735,
-    "sha256": "dd9c79be136a66d908ab1351cbc3298dc14a16759897ef0030104969134570ee"
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
+    "records": 62800,
+    "sha256": "25a306d7d49de88af8cf17e61a492d44bf699de1269aea400659a3d19e555eb1"
   },
   "crude": {
     "url": "https://www.cbn.gov.ng/api/GetAllDailyCrude",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
-    "records": 4000,
-    "sha256": "57cde0b81b1b175dd1c628a55f15bc23bcd925d6266de3613a877eebd5391ce7"
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
+    "records": 4003,
+    "sha256": "e14fb12c5a891621b279e204d159651ed31bce459d15ad259c6c4493b39dcdb2"
   },
   "us_cpi": {
     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-    "pulled_at_utc": "2026-11-23T18:01:06+00:00",
+    "pulled_at_utc": "2026-11-30T19:05:38+00:00",
     "records": 959,
     "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde"
   }
