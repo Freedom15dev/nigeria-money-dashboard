@@ -1,14 +1,14 @@
 {
   "latest_month": "2026-10-01",
   "latest_month_label": "October 2026",
-  "built_at_utc": "2026-11-30T19:05:46+00:00",
+  "built_at_utc": "2026-12-07T19:11:21+00:00",
   "pulled_at_utc": {
-    "inflation": "2026-11-30T19:05:38+00:00",
-    "money_market": "2026-11-30T19:05:38+00:00",
-    "money_credit": "2026-11-30T19:05:38+00:00",
-    "exchange_rates": "2026-11-30T19:05:38+00:00",
-    "crude": "2026-11-30T19:05:38+00:00",
-    "us_cpi": "2026-11-30T19:05:38+00:00"
+    "inflation": "2026-12-07T19:11:13+00:00",
+    "money_market": "2026-12-07T19:11:13+00:00",
+    "money_credit": "2026-12-07T19:11:13+00:00",
+    "exchange_rates": "2026-12-07T19:11:13+00:00",
+    "crude": "2026-12-07T19:11:13+00:00",
+    "us_cpi": "2026-12-07T19:11:13+00:00"
   },
   "rows": {
     "panel": 286,
@@ -45,9 +45,9 @@
     "Known difference from credit-squeeze: neg_prime published 72, now 71 (the prime rate's Sep 2025 glitch (11.90%) is treated as missing here; credit-squeeze counted it as a month with a negative real prime rate).",
     "Credit article reproduced: 14 of 15 published numbers match exactly, 1 known difference listed.",
     "Models reproduce the articles on data to Sep 2026: all 43 published numbers match (inflation to 0.1 point, naira to the nearest ₦10).",
-    "Forecast vintages: all 3 saved files unchanged.",
-    "Vintage inflation_2026-10.csv saved (pipeline).",
-    "Vintage naira_2026-10.csv saved (pipeline)."
+    "Forecast vintages: all 5 saved files unchanged.",
+    "Vintage inflation_2026-10.csv already saved (pipeline); left unchanged.",
+    "Vintage naira_2026-10.csv already saved (pipeline); left unchanged."
   ],
   "trap_notes": {
     "revised_2025_inflation": "In January 2026 the NBS revised its 2025 inflation figures, raising each month by about 3 points (the January 2025 rebasing had used the wrong base period). The CBN feed holds the revised figures and we use them as they are, so 2025 inflation here is higher than the numbers first reported in the news.",
